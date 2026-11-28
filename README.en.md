@@ -352,23 +352,15 @@ not legal advice; obtain local counsel for your jurisdiction.
 - **linux/factory-linux-arm64-2.1.35-intl.tar.gz** — 41,270,713 bytes
 - **vscode/aruhan-vscode-intl.vsix** — 88,679,283 bytes
 - **windows/Aruhan-CLI-Setup-2.1.35-intl.exe** — 21,988,708 bytes
-- **windows/aruhan-desktop-arm64-intl.exe** — 38,402,048 bytes
-- **windows/aruhan-desktop-intl.exe** — 44,160,512 bytes
 - **windows/Aruhan-Desktop-Setup-2.1.35-intl.exe** — 33,653,552 bytes
 - **windows/aruhan-desktop-windows-amd64-2.1.35-intl.zip** — 15,608,032 bytes
 - **windows/aruhan-desktop-windows-arm64-2.1.35-intl.zip** — 13,122,446 bytes
-- **windows/aruhan-intl.exe** — 73,171,968 bytes
 - **windows/Aruhan-Setup-2.1.35-intl.exe** — 33,661,090 bytes
 - **windows/aruhan-tui-installer-windows-amd64-intl.exe** — 76,730,880 bytes
 - **windows/aruhan-tui-installer-windows-arm64-intl.exe** — 71,738,368 bytes
 - **windows/aruhan-windows-amd64-2.1.35-intl.zip** — 29,180,593 bytes
-- **windows/aruhan-windows-amd64-intl.exe** — 73,171,968 bytes
 - **windows/aruhan-windows-arm64-2.1.35-intl.zip** — 26,894,088 bytes
-- **windows/aruhan-windows-arm64-intl.exe** — 68,377,088 bytes
-- **windows/factory-intl.exe** — 41,382,912 bytes
 - **windows/Factory-Setup-2.1.35-intl.exe** — 34,304,558 bytes
-- **windows/factory-windows-amd64-intl.exe** — 41,382,912 bytes
-- **windows/factory-windows-arm64-intl.exe** — 38,086,656 bytes
 
 </details>
 
