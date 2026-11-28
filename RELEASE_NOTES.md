@@ -20,23 +20,15 @@ one configuration directory. This release contains compiled artifacts only.
 | **linux/factory-linux-arm64-2.1.35-intl.tar.gz** | 41270713 |
 | **vscode/aruhan-vscode-intl.vsix** | 88679283 |
 | **windows/Aruhan-CLI-Setup-2.1.35-intl.exe** | 21988708 |
-| **windows/aruhan-desktop-arm64-intl.exe** | 38402048 |
-| **windows/aruhan-desktop-intl.exe** | 44160512 |
 | **windows/Aruhan-Desktop-Setup-2.1.35-intl.exe** | 33653552 |
 | **windows/aruhan-desktop-windows-amd64-2.1.35-intl.zip** | 15608032 |
 | **windows/aruhan-desktop-windows-arm64-2.1.35-intl.zip** | 13122446 |
-| **windows/aruhan-intl.exe** | 73171968 |
 | **windows/Aruhan-Setup-2.1.35-intl.exe** | 33661090 |
 | **windows/aruhan-tui-installer-windows-amd64-intl.exe** | 76730880 |
 | **windows/aruhan-tui-installer-windows-arm64-intl.exe** | 71738368 |
 | **windows/aruhan-windows-amd64-2.1.35-intl.zip** | 29180593 |
-| **windows/aruhan-windows-amd64-intl.exe** | 73171968 |
 | **windows/aruhan-windows-arm64-2.1.35-intl.zip** | 26894088 |
-| **windows/aruhan-windows-arm64-intl.exe** | 68377088 |
-| **windows/factory-intl.exe** | 41382912 |
 | **windows/Factory-Setup-2.1.35-intl.exe** | 34304558 |
-| **windows/factory-windows-amd64-intl.exe** | 41382912 |
-| **windows/factory-windows-arm64-intl.exe** | 38086656 |
 
 ## Notes / 说明
 
