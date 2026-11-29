@@ -10,25 +10,25 @@ one configuration directory. This release contains compiled artifacts only.
 
 | Asset | Bytes |
 |---|---|
-| **darwin/aruhan-darwin-amd64-2.1.37-intl.tar.gz** | 43493339 |
-| **darwin/aruhan-darwin-arm64-2.1.37-intl.tar.gz** | 41145181 |
-| **darwin/factory-darwin-amd64-2.1.37-intl.tar.gz** | 45435561 |
-| **darwin/factory-darwin-arm64-2.1.37-intl.tar.gz** | 42814785 |
-| **linux/aruhan-linux-amd64-2.1.37-intl.tar.gz** | 42812901 |
-| **linux/aruhan-linux-arm64-2.1.37-intl.tar.gz** | 39657588 |
-| **linux/factory-linux-amd64-2.1.37-intl.tar.gz** | 44749472 |
-| **linux/factory-linux-arm64-2.1.37-intl.tar.gz** | 41308102 |
-| **vscode/aruhan-vscode-intl.vsix** | 88783230 |
-| **windows/Aruhan-CLI-Setup-2.1.37-intl.exe** | 22018927 |
-| **windows/Aruhan-Desktop-Setup-2.1.37-intl.exe** | 33691897 |
-| **windows/aruhan-desktop-windows-amd64-2.1.37-intl.zip** | 15640958 |
-| **windows/aruhan-desktop-windows-arm64-2.1.37-intl.zip** | 13147217 |
-| **windows/Aruhan-Setup-2.1.37-intl.exe** | 33720239 |
-| **windows/aruhan-tui-installer-windows-amd64-intl.exe** | 76821504 |
-| **windows/aruhan-tui-installer-windows-arm64-intl.exe** | 71816704 |
-| **windows/aruhan-windows-amd64-2.1.37-intl.zip** | 29219042 |
-| **windows/aruhan-windows-arm64-2.1.37-intl.zip** | 26925231 |
-| **windows/Factory-Setup-2.1.37-intl.exe** | 34335666 |
+| **darwin/aruhan-darwin-amd64-2.1.37-intl.tar.gz** | 43497779 |
+| **darwin/aruhan-darwin-arm64-2.1.37-intl.tar.gz** | 41149421 |
+| **darwin/factory-darwin-amd64-2.1.37-intl.tar.gz** | 45443790 |
+| **darwin/factory-darwin-arm64-2.1.37-intl.tar.gz** | 42819176 |
+| **linux/aruhan-linux-amd64-2.1.37-intl.tar.gz** | 42817992 |
+| **linux/aruhan-linux-arm64-2.1.37-intl.tar.gz** | 39659832 |
+| **linux/factory-linux-amd64-2.1.37-intl.tar.gz** | 44751734 |
+| **linux/factory-linux-arm64-2.1.37-intl.tar.gz** | 41308831 |
+| **vscode/aruhan-vscode-intl.vsix** | 88796143 |
+| **windows/Aruhan-CLI-Setup-2.1.37-intl.exe** | 22020440 |
+| **windows/Aruhan-Desktop-Setup-2.1.37-intl.exe** | 33704580 |
+| **windows/aruhan-desktop-windows-amd64-2.1.37-intl.zip** | 15641848 |
+| **windows/aruhan-desktop-windows-arm64-2.1.37-intl.zip** | 13146410 |
+| **windows/Aruhan-Setup-2.1.37-intl.exe** | 33720988 |
+| **windows/aruhan-tui-installer-windows-amd64-intl.exe** | 76828160 |
+| **windows/aruhan-tui-installer-windows-arm64-intl.exe** | 71822336 |
+| **windows/aruhan-windows-amd64-2.1.37-intl.zip** | 29222593 |
+| **windows/aruhan-windows-arm64-2.1.37-intl.zip** | 26927842 |
+| **windows/Factory-Setup-2.1.37-intl.exe** | 34333008 |
 
 ## Notes / 说明
 
