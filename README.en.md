@@ -342,25 +342,25 @@ not legal advice; obtain local counsel for your jurisdiction.
 <details>
 <summary><strong>Show all 19 assets</strong></summary>
 
-- **darwin/aruhan-darwin-amd64-2.1.37-intl.tar.gz** — 43,493,339 bytes
-- **darwin/aruhan-darwin-arm64-2.1.37-intl.tar.gz** — 41,145,181 bytes
-- **darwin/factory-darwin-amd64-2.1.37-intl.tar.gz** — 45,435,561 bytes
-- **darwin/factory-darwin-arm64-2.1.37-intl.tar.gz** — 42,814,785 bytes
-- **linux/aruhan-linux-amd64-2.1.37-intl.tar.gz** — 42,812,901 bytes
-- **linux/aruhan-linux-arm64-2.1.37-intl.tar.gz** — 39,657,588 bytes
-- **linux/factory-linux-amd64-2.1.37-intl.tar.gz** — 44,749,472 bytes
-- **linux/factory-linux-arm64-2.1.37-intl.tar.gz** — 41,308,102 bytes
-- **vscode/aruhan-vscode-intl.vsix** — 88,783,230 bytes
-- **windows/Aruhan-CLI-Setup-2.1.37-intl.exe** — 22,018,927 bytes
-- **windows/Aruhan-Desktop-Setup-2.1.37-intl.exe** — 33,691,897 bytes
-- **windows/aruhan-desktop-windows-amd64-2.1.37-intl.zip** — 15,640,958 bytes
-- **windows/aruhan-desktop-windows-arm64-2.1.37-intl.zip** — 13,147,217 bytes
-- **windows/Aruhan-Setup-2.1.37-intl.exe** — 33,720,239 bytes
-- **windows/aruhan-tui-installer-windows-amd64-intl.exe** — 76,821,504 bytes
-- **windows/aruhan-tui-installer-windows-arm64-intl.exe** — 71,816,704 bytes
-- **windows/aruhan-windows-amd64-2.1.37-intl.zip** — 29,219,042 bytes
-- **windows/aruhan-windows-arm64-2.1.37-intl.zip** — 26,925,231 bytes
-- **windows/Factory-Setup-2.1.37-intl.exe** — 34,335,666 bytes
+- **darwin/aruhan-darwin-amd64-2.1.37-intl.tar.gz** — 43,497,779 bytes
+- **darwin/aruhan-darwin-arm64-2.1.37-intl.tar.gz** — 41,149,421 bytes
+- **darwin/factory-darwin-amd64-2.1.37-intl.tar.gz** — 45,443,790 bytes
+- **darwin/factory-darwin-arm64-2.1.37-intl.tar.gz** — 42,819,176 bytes
+- **linux/aruhan-linux-amd64-2.1.37-intl.tar.gz** — 42,817,992 bytes
+- **linux/aruhan-linux-arm64-2.1.37-intl.tar.gz** — 39,659,832 bytes
+- **linux/factory-linux-amd64-2.1.37-intl.tar.gz** — 44,751,734 bytes
+- **linux/factory-linux-arm64-2.1.37-intl.tar.gz** — 41,308,831 bytes
+- **vscode/aruhan-vscode-intl.vsix** — 88,796,143 bytes
+- **windows/Aruhan-CLI-Setup-2.1.37-intl.exe** — 22,020,440 bytes
+- **windows/Aruhan-Desktop-Setup-2.1.37-intl.exe** — 33,704,580 bytes
+- **windows/aruhan-desktop-windows-amd64-2.1.37-intl.zip** — 15,641,848 bytes
+- **windows/aruhan-desktop-windows-arm64-2.1.37-intl.zip** — 13,146,410 bytes
+- **windows/Aruhan-Setup-2.1.37-intl.exe** — 33,720,988 bytes
+- **windows/aruhan-tui-installer-windows-amd64-intl.exe** — 76,828,160 bytes
+- **windows/aruhan-tui-installer-windows-arm64-intl.exe** — 71,822,336 bytes
+- **windows/aruhan-windows-amd64-2.1.37-intl.zip** — 29,222,593 bytes
+- **windows/aruhan-windows-arm64-2.1.37-intl.zip** — 26,927,842 bytes
+- **windows/Factory-Setup-2.1.37-intl.exe** — 34,333,008 bytes
 
 </details>
 
