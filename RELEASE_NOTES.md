@@ -1,6 +1,6 @@
-# Release v2.1.46 — International edition / 国际版
+# Release v2.1.47 — International edition / 国际版
 
-**Version v2.1.46** · **International edition** · [README](README.md) · [Install](INSTALL.md) · [License](LICENSE) · [Disclaimer](DISCLAIMER.md)
+**Version v2.1.47** · **International edition** · [README](README.md) · [Install](INSTALL.md) · [License](LICENSE) · [Disclaimer](DISCLAIMER.md)
 
 Aruhan is a local-first AI engineering workspace: CLI, terminal UI, desktop
 app, VS Code extension, and the Factory control plane share one runtime and
@@ -10,25 +10,25 @@ one configuration directory. This release contains compiled artifacts only.
 
 | Asset | Bytes |
 |---|---|
-| **darwin/aruhan-darwin-amd64-2.1.46-intl.tar.gz** | 45525616 |
-| **darwin/aruhan-darwin-arm64-2.1.46-intl.tar.gz** | 42996863 |
-| **darwin/factory-darwin-amd64-2.1.46-intl.tar.gz** | 47524875 |
-| **darwin/factory-darwin-arm64-2.1.46-intl.tar.gz** | 44713754 |
-| **linux/aruhan-linux-amd64-2.1.46-intl.tar.gz** | 44824626 |
-| **linux/aruhan-linux-arm64-2.1.46-intl.tar.gz** | 41453240 |
-| **linux/factory-linux-amd64-2.1.46-intl.tar.gz** | 46805454 |
-| **linux/factory-linux-arm64-2.1.46-intl.tar.gz** | 43143606 |
-| **vscode/aruhan-vscode-intl.vsix** | 92957424 |
-| **windows/Aruhan-CLI-Setup-2.1.46-intl.exe** | 23027951 |
-| **windows/Aruhan-Desktop-Setup-2.1.46-intl.exe** | 35220332 |
-| **windows/aruhan-desktop-windows-amd64-2.1.46-intl.zip** | 16296951 |
-| **windows/aruhan-desktop-windows-arm64-2.1.46-intl.zip** | 13732792 |
-| **windows/Aruhan-Setup-2.1.46-intl.exe** | 35212816 |
-| **windows/aruhan-tui-installer-windows-amd64-intl.exe** | 80153088 |
-| **windows/aruhan-tui-installer-windows-arm64-intl.exe** | 74786304 |
-| **windows/aruhan-windows-amd64-2.1.46-intl.zip** | 30594920 |
-| **windows/aruhan-windows-arm64-2.1.46-intl.zip** | 28147143 |
-| **windows/Factory-Setup-2.1.46-intl.exe** | 35885289 |
+| **darwin/aruhan-darwin-amd64-2.1.47-intl.tar.gz** | 45560742 |
+| **darwin/aruhan-darwin-arm64-2.1.47-intl.tar.gz** | 43040095 |
+| **darwin/factory-darwin-amd64-2.1.47-intl.tar.gz** | 47567380 |
+| **darwin/factory-darwin-arm64-2.1.47-intl.tar.gz** | 44751735 |
+| **linux/aruhan-linux-amd64-2.1.47-intl.tar.gz** | 44865261 |
+| **linux/aruhan-linux-arm64-2.1.47-intl.tar.gz** | 41489161 |
+| **linux/factory-linux-amd64-2.1.47-intl.tar.gz** | 46839953 |
+| **linux/factory-linux-arm64-2.1.47-intl.tar.gz** | 43178259 |
+| **vscode/aruhan-vscode-intl.vsix** | 93056969 |
+| **windows/Aruhan-CLI-Setup-2.1.47-intl.exe** | 23050295 |
+| **windows/Aruhan-Desktop-Setup-2.1.47-intl.exe** | 35259790 |
+| **windows/aruhan-desktop-windows-amd64-2.1.47-intl.zip** | 16305394 |
+| **windows/aruhan-desktop-windows-arm64-2.1.47-intl.zip** | 13742997 |
+| **windows/Aruhan-Setup-2.1.47-intl.exe** | 35256855 |
+| **windows/aruhan-tui-installer-windows-amd64-intl.exe** | 80225792 |
+| **windows/aruhan-tui-installer-windows-arm64-intl.exe** | 74856960 |
+| **windows/aruhan-windows-amd64-2.1.47-intl.zip** | 30629191 |
+| **windows/aruhan-windows-arm64-2.1.47-intl.zip** | 28175672 |
+| **windows/Factory-Setup-2.1.47-intl.exe** | 35914913 |
 
 ## Notes / 说明
 
@@ -44,14 +44,14 @@ remain responsible for local compliance.
 
 ## Licensing / 授权
 
-Official release builds include a 30-day evaluation period from the first run.
+Official release builds include a 10-day evaluation period from the first run.
 The first-run record is encrypted with a machine-bound key and anchored; deleting
 it alone blocks startup. Continued use after the evaluation period,
 commercial use, private/on-premises deployment, custom development, and
 source-code or perpetual buyout require a separate written license.
 Contact **37735973@qq.com**.
 
-官方发布包包含从首次运行起算的 30 天评估期。首次运行记录使用机器绑定密钥加密
+官方发布包包含从首次运行起算的 10 天评估期。首次运行记录使用机器绑定密钥加密
 并保存锚点；只删除该记录会阻止启动。评估期结束后继续使用、商业使用、
 私有化/本地部署、定制开发以及源码或永久买断，需要另行签署书面授权。
 联系 **37735973@qq.com**。
