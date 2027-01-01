@@ -1,27 +1,27 @@
 # Aruhan — International edition / 国际版
 
-**⬇ [下载 / Download](https://github.com/xizhihao1/Aruhan/releases/tag/v2.1.58)**
+**⬇ [下载 / Download](https://github.com/xizhihao1/Aruhan/releases/tag/v2.1.59)**
 
 <details name="lang">
 <summary><strong>中文 / Chinese</strong></summary>
 
-**⬇ [立即下载 Windows 安装包](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/Aruhan-Setup-2.1.58-intl.exe)** —
-[macOS](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-desktop-darwin-amd64-intl) · [Linux](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-linux-amd64-2.1.58-intl.tar.gz) · 全部平台见下表
+**⬇ [立即下载 Windows 安装包](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/Aruhan-Setup-2.1.59-intl.exe)** —
+[macOS](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-desktop-darwin-amd64-intl) · [Linux](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-linux-amd64-2.1.59-intl.tar.gz) · 全部平台见下表
 
 ## 下载 / Download
 
 | 平台 | 安装包 | 说明 | 下载 |
 |---|---|---|---|
-| Windows | 合集：CLI + 桌面 |一次安装 CLI 与桌面端。 |  [Aruhan 安装包](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/Aruhan-Setup-2.1.58-intl.exe) |
-| Windows | 单独安装包 |只安装需要的端。 |  [CLI](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/Aruhan-CLI-Setup-2.1.58-intl.exe) · [桌面](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/Aruhan-Desktop-Setup-2.1.58-intl.exe) · [Factory](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/Factory-Setup-2.1.58-intl.exe) |
-| Windows | 便携 ZIP |免安装，解压即用。 |  [amd64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-windows-amd64-2.1.58-intl.zip) · [arm64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-windows-arm64-2.1.58-intl.zip) |
-| Windows arm64 | TUI 安装器 |Windows ARM 终端界面安装器。 |  [amd64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-tui-installer-windows-amd64-intl.exe) · [arm64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-tui-installer-windows-arm64-intl.exe) |
-| macOS | 桌面应用 |原生应用；headless 构建用浏览器打开界面。 |  [Intel](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-desktop-darwin-amd64-intl) · [Apple Silicon](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-desktop-darwin-arm64-intl) |
-| macOS | CLI/TUI 压缩包 |CLI 与 TUI 的 tar.gz 压缩包。 |  [Intel](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-darwin-amd64-2.1.58-intl.tar.gz) · [Apple Silicon](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-darwin-arm64-2.1.58-intl.tar.gz) |
-| Linux | 桌面应用 |headless 二进制，启动后用浏览器打开界面。 |  [x64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-desktop-linux-amd64-intl) · [arm64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-desktop-linux-arm64-intl) |
-| Linux | CLI/TUI/Factory 压缩包 |CLI、TUI 与 Factory 的 tar.gz 压缩包。 |  [x64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-linux-amd64-2.1.58-intl.tar.gz) · [arm64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-linux-arm64-2.1.58-intl.tar.gz) |
-| VS Code | 扩展 |在 VS Code 扩展视图安装。 |  [VSIX](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-vscode-intl.vsix) |
-| 全部 | 完整性校验 |所有分发文件的校验和。 |  [SHA256SUMS](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/SHA256SUMS) |
+| Windows | 合集：CLI + 桌面 |一次安装 CLI 与桌面端。 |  [Aruhan 安装包](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/Aruhan-Setup-2.1.59-intl.exe) |
+| Windows | 单独安装包 |只安装需要的端。 |  [CLI](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/Aruhan-CLI-Setup-2.1.59-intl.exe) · [桌面](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/Aruhan-Desktop-Setup-2.1.59-intl.exe) · [Factory](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/Factory-Setup-2.1.59-intl.exe) |
+| Windows | 便携 ZIP |免安装，解压即用。 |  [amd64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-windows-amd64-2.1.59-intl.zip) · [arm64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-windows-arm64-2.1.59-intl.zip) |
+| Windows arm64 | TUI 安装器 |Windows ARM 终端界面安装器。 |  [amd64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-tui-installer-windows-amd64-intl.exe) · [arm64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-tui-installer-windows-arm64-intl.exe) |
+| macOS | 桌面应用 |原生应用；headless 构建用浏览器打开界面。 |  [Intel](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-desktop-darwin-amd64-intl) · [Apple Silicon](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-desktop-darwin-arm64-intl) |
+| macOS | CLI/TUI 压缩包 |CLI 与 TUI 的 tar.gz 压缩包。 |  [Intel](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-darwin-amd64-2.1.59-intl.tar.gz) · [Apple Silicon](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-darwin-arm64-2.1.59-intl.tar.gz) |
+| Linux | 桌面应用 |headless 二进制，启动后用浏览器打开界面。 |  [x64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-desktop-linux-amd64-intl) · [arm64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-desktop-linux-arm64-intl) |
+| Linux | CLI/TUI/Factory 压缩包 |CLI、TUI 与 Factory 的 tar.gz 压缩包。 |  [x64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-linux-amd64-2.1.59-intl.tar.gz) · [arm64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-linux-arm64-2.1.59-intl.tar.gz) |
+| VS Code | 扩展 |在 VS Code 扩展视图安装。 |  [VSIX](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-vscode-intl.vsix) |
+| 全部 | 完整性校验 |所有分发文件的校验和。 |  [SHA256SUMS](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/SHA256SUMS) |
 
 安装、升级、PATH、Gatekeeper 与 SmartScreen 说明见 [INSTALL.md](INSTALL.md)；
 完整资产列表在页面最下方。
@@ -30,7 +30,7 @@
 
 # Aruhan — 国际版
 
-**版本 v2.1.58** · **国际版** · [下载](https://github.com/xizhihao1/Aruhan/releases) · [安装](INSTALL.md) · [许可证](LICENSE.zh-CN.md) · [免责声明](DISCLAIMER.md)
+**版本 v2.1.59** · **国际版** · [下载](https://github.com/xizhihao1/Aruhan/releases) · [安装](INSTALL.md) · [许可证](LICENSE.zh-CN.md) · [免责声明](DISCLAIMER.md)
 
 **你的代码库，你的机器，你的模型；一个真正把工程闭环跑完的 AI 工程师。**
 
@@ -172,11 +172,11 @@ Factory 是面向"必须可重复"的工作的控制面。Pack 定义交付过�
 
 | 你需要 | 下载 |
 |---|---|
-| Windows 全量安装（推荐） | **Aruhan-Setup-2.1.58-intl.exe** |
-| 仅 Windows CLI | **Aruhan-CLI-Setup-2.1.58-intl.exe** |
-| 仅 Windows 桌面端 | **Aruhan-Desktop-Setup-2.1.58-intl.exe** |
-| Windows Factory | **Factory-Setup-2.1.58-intl.exe** |
-| Windows 便携版 | 对应的 **aruhan-windows-*-2.1.58-intl.zip** |
+| Windows 全量安装（推荐） | **Aruhan-Setup-2.1.59-intl.exe** |
+| 仅 Windows CLI | **Aruhan-CLI-Setup-2.1.59-intl.exe** |
+| 仅 Windows 桌面端 | **Aruhan-Desktop-Setup-2.1.59-intl.exe** |
+| Windows Factory | **Factory-Setup-2.1.59-intl.exe** |
+| Windows 便携版 | 对应的 **aruhan-windows-*-2.1.59-intl.zip** |
 | Linux CLI / Factory | **aruhan-linux-*.tar.gz**、**factory-linux-*.tar.gz** |
 | macOS CLI / Factory | **aruhan-darwin-*.tar.gz**、**factory-darwin-*.tar.gz** |
 | Linux / macOS 桌面端 | 对应的 **aruhan-desktop-*-intl** 二进制 **加** 同目录（或 `PATH`）中的 **aruhan** CLI |
@@ -296,25 +296,25 @@ Aruhan 会执行模型请求的工具，可能修改文件、运行命令、调�
 <details>
 <summary><strong>展开全部 19 个资产</strong></summary>
 
-- **darwin/aruhan-darwin-amd64-2.1.58-intl.tar.gz** — 46,542,961 bytes
-- **darwin/aruhan-darwin-arm64-2.1.58-intl.tar.gz** — 43,934,120 bytes
-- **darwin/factory-darwin-amd64-2.1.58-intl.tar.gz** — 48,587,868 bytes
-- **darwin/factory-darwin-arm64-2.1.58-intl.tar.gz** — 45,685,846 bytes
-- **linux/aruhan-linux-amd64-2.1.58-intl.tar.gz** — 45,831,347 bytes
-- **linux/aruhan-linux-arm64-2.1.58-intl.tar.gz** — 42,359,686 bytes
-- **linux/factory-linux-amd64-2.1.58-intl.tar.gz** — 47,857,975 bytes
-- **linux/factory-linux-arm64-2.1.58-intl.tar.gz** — 44,084,978 bytes
-- **vscode/aruhan-vscode-intl.vsix** — 95,371,370 bytes
-- **windows/Aruhan-CLI-Setup-2.1.58-intl.exe** — 23,603,237 bytes
-- **windows/Aruhan-Desktop-Setup-2.1.58-intl.exe** — 35,952,155 bytes
-- **windows/aruhan-desktop-windows-amd64-2.1.58-intl.zip** — 16,533,990 bytes
-- **windows/aruhan-desktop-windows-arm64-2.1.58-intl.zip** — 13,956,173 bytes
-- **windows/Aruhan-Setup-2.1.58-intl.exe** — 35,963,389 bytes
-- **windows/aruhan-tui-installer-windows-amd64-intl.exe** — 82,104,832 bytes
-- **windows/aruhan-tui-installer-windows-arm64-intl.exe** — 76,509,184 bytes
-- **windows/aruhan-windows-amd64-2.1.58-intl.zip** — 31,379,401 bytes
-- **windows/aruhan-windows-arm64-2.1.58-intl.zip** — 28,832,997 bytes
-- **windows/Factory-Setup-2.1.58-intl.exe** — 36,660,550 bytes
+- **darwin/aruhan-darwin-amd64-2.1.59-intl.tar.gz** — 46,587,501 bytes
+- **darwin/aruhan-darwin-arm64-2.1.59-intl.tar.gz** — 43,972,825 bytes
+- **darwin/factory-darwin-amd64-2.1.59-intl.tar.gz** — 48,631,727 bytes
+- **darwin/factory-darwin-arm64-2.1.59-intl.tar.gz** — 45,718,801 bytes
+- **linux/aruhan-linux-amd64-2.1.59-intl.tar.gz** — 45,876,702 bytes
+- **linux/aruhan-linux-arm64-2.1.59-intl.tar.gz** — 42,401,683 bytes
+- **linux/factory-linux-amd64-2.1.59-intl.tar.gz** — 47,904,955 bytes
+- **linux/factory-linux-arm64-2.1.59-intl.tar.gz** — 44,125,873 bytes
+- **vscode/aruhan-vscode-intl.vsix** — 95,505,100 bytes
+- **windows/Aruhan-CLI-Setup-2.1.59-intl.exe** — 23,626,332 bytes
+- **windows/Aruhan-Desktop-Setup-2.1.59-intl.exe** — 35,987,929 bytes
+- **windows/aruhan-desktop-windows-amd64-2.1.59-intl.zip** — 16,538,677 bytes
+- **windows/aruhan-desktop-windows-arm64-2.1.59-intl.zip** — 13,960,065 bytes
+- **windows/Aruhan-Setup-2.1.59-intl.exe** — 36,002,185 bytes
+- **windows/aruhan-tui-installer-windows-amd64-intl.exe** — 82,209,792 bytes
+- **windows/aruhan-tui-installer-windows-arm64-intl.exe** — 76,598,784 bytes
+- **windows/aruhan-windows-amd64-2.1.59-intl.zip** — 31,418,120 bytes
+- **windows/aruhan-windows-arm64-2.1.59-intl.zip** — 28,868,789 bytes
+- **windows/Factory-Setup-2.1.59-intl.exe** — 36,686,833 bytes
 
 </details>
 
@@ -334,25 +334,25 @@ Aruhan 会执行模型请求的工具，可能修改文件、运行命令、调�
 <details name="lang" open>
 <summary><strong>English</strong></summary>
 
-**Version v2.1.58** · **International edition** · [Download](https://github.com/xizhihao1/Aruhan/releases) · [Install](INSTALL.md) · [License](LICENSE) · [Disclaimer](DISCLAIMER.md)
+**Version v2.1.59** · **International edition** · [Download](https://github.com/xizhihao1/Aruhan/releases) · [Install](INSTALL.md) · [License](LICENSE) · [Disclaimer](DISCLAIMER.md)
 
-**⬇ [Download Aruhan 2.1.58 for Windows](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/Aruhan-Setup-2.1.58-intl.exe)** —
-[macOS](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-desktop-darwin-amd64-intl) · [Linux](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-linux-amd64-2.1.58-intl.tar.gz) · all platforms below
+**⬇ [Download Aruhan 2.1.59 for Windows](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/Aruhan-Setup-2.1.59-intl.exe)** —
+[macOS](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-desktop-darwin-amd64-intl) · [Linux](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-linux-amd64-2.1.59-intl.tar.gz) · all platforms below
 
 ## Download / 下载
 
 | Platform | Package | What it is | Download |
 |---|---|---|---|
-| Windows | Bundle: CLI + desktop |Single installer for the CLI and desktop app. |  [Aruhan bundle installer](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/Aruhan-Setup-2.1.58-intl.exe) |
-| Windows | Separate installers |Install only the surface you need. |  [CLI](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/Aruhan-CLI-Setup-2.1.58-intl.exe) · [Desktop](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/Aruhan-Desktop-Setup-2.1.58-intl.exe) · [Factory](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/Factory-Setup-2.1.58-intl.exe) |
-| Windows | Portable ZIP |No-install ZIP; unpack and run. |  [amd64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-windows-amd64-2.1.58-intl.zip) · [arm64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-windows-arm64-2.1.58-intl.zip) |
-| Windows arm64 | TUI installer |Terminal UI installer for Windows on ARM. |  [amd64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-tui-installer-windows-amd64-intl.exe) · [arm64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-tui-installer-windows-arm64-intl.exe) |
-| macOS | Desktop app |Native app; headless builds serve the UI in a browser. |  [Intel](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-desktop-darwin-amd64-intl) · [Apple Silicon](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-desktop-darwin-arm64-intl) |
-| macOS | CLI/TUI tarball |CLI and TUI in a .tar.gz archive. |  [Intel](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-darwin-amd64-2.1.58-intl.tar.gz) · [Apple Silicon](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-darwin-arm64-2.1.58-intl.tar.gz) |
-| Linux | Desktop app |Headless binary; opens a local browser UI. |  [x64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-desktop-linux-amd64-intl) · [arm64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-desktop-linux-arm64-intl) |
-| Linux | CLI/TUI/Factory tarball |CLI, TUI and Factory in a .tar.gz archive. |  [x64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-linux-amd64-2.1.58-intl.tar.gz) · [arm64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-linux-arm64-2.1.58-intl.tar.gz) |
-| VS Code | Extension |Install from the VS Code Extensions view. |  [VSIX](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/aruhan-vscode-intl.vsix) |
-| All | Integrity |Checksums for every distributed file. |  [SHA256SUMS](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/SHA256SUMS) |
+| Windows | Bundle: CLI + desktop |Single installer for the CLI and desktop app. |  [Aruhan bundle installer](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/Aruhan-Setup-2.1.59-intl.exe) |
+| Windows | Separate installers |Install only the surface you need. |  [CLI](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/Aruhan-CLI-Setup-2.1.59-intl.exe) · [Desktop](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/Aruhan-Desktop-Setup-2.1.59-intl.exe) · [Factory](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/Factory-Setup-2.1.59-intl.exe) |
+| Windows | Portable ZIP |No-install ZIP; unpack and run. |  [amd64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-windows-amd64-2.1.59-intl.zip) · [arm64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-windows-arm64-2.1.59-intl.zip) |
+| Windows arm64 | TUI installer |Terminal UI installer for Windows on ARM. |  [amd64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-tui-installer-windows-amd64-intl.exe) · [arm64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-tui-installer-windows-arm64-intl.exe) |
+| macOS | Desktop app |Native app; headless builds serve the UI in a browser. |  [Intel](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-desktop-darwin-amd64-intl) · [Apple Silicon](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-desktop-darwin-arm64-intl) |
+| macOS | CLI/TUI tarball |CLI and TUI in a .tar.gz archive. |  [Intel](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-darwin-amd64-2.1.59-intl.tar.gz) · [Apple Silicon](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-darwin-arm64-2.1.59-intl.tar.gz) |
+| Linux | Desktop app |Headless binary; opens a local browser UI. |  [x64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-desktop-linux-amd64-intl) · [arm64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-desktop-linux-arm64-intl) |
+| Linux | CLI/TUI/Factory tarball |CLI, TUI and Factory in a .tar.gz archive. |  [x64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-linux-amd64-2.1.59-intl.tar.gz) · [arm64](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-linux-arm64-2.1.59-intl.tar.gz) |
+| VS Code | Extension |Install from the VS Code Extensions view. |  [VSIX](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/aruhan-vscode-intl.vsix) |
+| All | Integrity |Checksums for every distributed file. |  [SHA256SUMS](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/SHA256SUMS) |
 
 Install, upgrade, PATH, Gatekeeper and SmartScreen notes are in
 [INSTALL.md](INSTALL.md); the full asset list is at the bottom of this page.
@@ -529,11 +529,11 @@ provider fallback.
 
 | You want | Download |
 |---|---|
-| Windows, everything (recommended) | **Aruhan-Setup-2.1.58-intl.exe** |
-| Windows CLI only | **Aruhan-CLI-Setup-2.1.58-intl.exe** |
-| Windows desktop only | **Aruhan-Desktop-Setup-2.1.58-intl.exe** |
-| Windows Factory | **Factory-Setup-2.1.58-intl.exe** |
-| Windows portable | the matching **aruhan-windows-*-2.1.58-intl.zip** |
+| Windows, everything (recommended) | **Aruhan-Setup-2.1.59-intl.exe** |
+| Windows CLI only | **Aruhan-CLI-Setup-2.1.59-intl.exe** |
+| Windows desktop only | **Aruhan-Desktop-Setup-2.1.59-intl.exe** |
+| Windows Factory | **Factory-Setup-2.1.59-intl.exe** |
+| Windows portable | the matching **aruhan-windows-*-2.1.59-intl.zip** |
 | Linux CLI / Factory | **aruhan-linux-*.tar.gz**, **factory-linux-*.tar.gz** |
 | macOS CLI / Factory | **aruhan-darwin-*.tar.gz**, **factory-darwin-*.tar.gz** |
 | Linux / macOS desktop | the matching **aruhan-desktop-*-intl** binary **plus** the **aruhan** CLI in the same directory (or on `PATH`) |
@@ -676,25 +676,25 @@ not legal advice; obtain local counsel for your jurisdiction.
 <details>
 <summary><strong>Show all 19 assets</strong></summary>
 
-- **darwin/aruhan-darwin-amd64-2.1.58-intl.tar.gz** — 46,542,961 bytes
-- **darwin/aruhan-darwin-arm64-2.1.58-intl.tar.gz** — 43,934,120 bytes
-- **darwin/factory-darwin-amd64-2.1.58-intl.tar.gz** — 48,587,868 bytes
-- **darwin/factory-darwin-arm64-2.1.58-intl.tar.gz** — 45,685,846 bytes
-- **linux/aruhan-linux-amd64-2.1.58-intl.tar.gz** — 45,831,347 bytes
-- **linux/aruhan-linux-arm64-2.1.58-intl.tar.gz** — 42,359,686 bytes
-- **linux/factory-linux-amd64-2.1.58-intl.tar.gz** — 47,857,975 bytes
-- **linux/factory-linux-arm64-2.1.58-intl.tar.gz** — 44,084,978 bytes
-- **vscode/aruhan-vscode-intl.vsix** — 95,371,370 bytes
-- **windows/Aruhan-CLI-Setup-2.1.58-intl.exe** — 23,603,237 bytes
-- **windows/Aruhan-Desktop-Setup-2.1.58-intl.exe** — 35,952,155 bytes
-- **windows/aruhan-desktop-windows-amd64-2.1.58-intl.zip** — 16,533,990 bytes
-- **windows/aruhan-desktop-windows-arm64-2.1.58-intl.zip** — 13,956,173 bytes
-- **windows/Aruhan-Setup-2.1.58-intl.exe** — 35,963,389 bytes
-- **windows/aruhan-tui-installer-windows-amd64-intl.exe** — 82,104,832 bytes
-- **windows/aruhan-tui-installer-windows-arm64-intl.exe** — 76,509,184 bytes
-- **windows/aruhan-windows-amd64-2.1.58-intl.zip** — 31,379,401 bytes
-- **windows/aruhan-windows-arm64-2.1.58-intl.zip** — 28,832,997 bytes
-- **windows/Factory-Setup-2.1.58-intl.exe** — 36,660,550 bytes
+- **darwin/aruhan-darwin-amd64-2.1.59-intl.tar.gz** — 46,587,501 bytes
+- **darwin/aruhan-darwin-arm64-2.1.59-intl.tar.gz** — 43,972,825 bytes
+- **darwin/factory-darwin-amd64-2.1.59-intl.tar.gz** — 48,631,727 bytes
+- **darwin/factory-darwin-arm64-2.1.59-intl.tar.gz** — 45,718,801 bytes
+- **linux/aruhan-linux-amd64-2.1.59-intl.tar.gz** — 45,876,702 bytes
+- **linux/aruhan-linux-arm64-2.1.59-intl.tar.gz** — 42,401,683 bytes
+- **linux/factory-linux-amd64-2.1.59-intl.tar.gz** — 47,904,955 bytes
+- **linux/factory-linux-arm64-2.1.59-intl.tar.gz** — 44,125,873 bytes
+- **vscode/aruhan-vscode-intl.vsix** — 95,505,100 bytes
+- **windows/Aruhan-CLI-Setup-2.1.59-intl.exe** — 23,626,332 bytes
+- **windows/Aruhan-Desktop-Setup-2.1.59-intl.exe** — 35,987,929 bytes
+- **windows/aruhan-desktop-windows-amd64-2.1.59-intl.zip** — 16,538,677 bytes
+- **windows/aruhan-desktop-windows-arm64-2.1.59-intl.zip** — 13,960,065 bytes
+- **windows/Aruhan-Setup-2.1.59-intl.exe** — 36,002,185 bytes
+- **windows/aruhan-tui-installer-windows-amd64-intl.exe** — 82,209,792 bytes
+- **windows/aruhan-tui-installer-windows-arm64-intl.exe** — 76,598,784 bytes
+- **windows/aruhan-windows-amd64-2.1.59-intl.zip** — 31,418,120 bytes
+- **windows/aruhan-windows-arm64-2.1.59-intl.zip** — 28,868,789 bytes
+- **windows/Factory-Setup-2.1.59-intl.exe** — 36,686,833 bytes
 
 </details>
 
