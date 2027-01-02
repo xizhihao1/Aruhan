@@ -1,4 +1,4 @@
-# Install / 安装 — Aruhan v2.1.59 (International edition / 国际版)
+# Install / 安装 — Aruhan v2.1.60 (International edition / 国际版)
 
 ## Windows
 
